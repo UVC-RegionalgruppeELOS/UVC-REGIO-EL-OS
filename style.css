@@ -806,3 +806,18 @@ form button[type="submit"]:hover,
 .marquee-track.baumuster-speed {
     animation-duration: 90s;
 }
+/* Kompakte Baureihen-Laufleiste auf der Startseite */
+.marquee-kompakt {
+    padding: 8px 12px;
+}
+
+.marquee-kompakt .marquee-item img {
+    height: 75px;
+    width: auto;
+    object-fit: contain;
+}
+
+.marquee-kompakt .marquee-caption {
+    font-size: 0.75rem;
+    padding: 3px 6px;
+}
