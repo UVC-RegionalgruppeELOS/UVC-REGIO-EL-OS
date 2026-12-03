@@ -762,3 +762,47 @@ form button[type="submit"]:hover,
     border-radius: 6px;
     cursor: zoom-in;
 }
+/* --- Kompakte Baureihen-Bildlaufleiste (Startseite) --- */
+.marquee-box.marquee-kompakt {
+    max-width: 900px;
+    width: 90%;
+    margin: 20px auto;
+    padding: 12px 16px;
+}
+
+.marquee-kompakt .marquee {
+    padding: 8px 0;
+}
+
+.marquee-kompakt .marquee-item img {
+    height: 95px;
+    box-shadow: none;
+    background: #ffffff;
+    padding: 4px 8px;
+}
+
+.marquee-track.baumuster-speed {
+    animation-duration: 90s;
+}
+/* --- Kompakte Baureihen-Bildlaufleiste (Startseite) --- */
+.marquee-box.marquee-kompakt {
+    max-width: 900px;
+    width: 90%;
+    margin: 20px auto;
+    padding: 12px 16px;
+}
+
+.marquee-kompakt .marquee {
+    padding: 8px 0;
+}
+
+.marquee-kompakt .marquee-item img {
+    height: 95px;
+    box-shadow: none;
+    background: #ffffff;
+    padding: 4px 8px;
+}
+
+.marquee-track.baumuster-speed {
+    animation-duration: 90s;
+}
