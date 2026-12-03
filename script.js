@@ -131,12 +131,12 @@ function shuffleImages(array) {
     return copy;
 }
 
-function buildSeamlessMarquee(trackId, imageList) {
+function buildSeamlessMarquee(trackId, imageList, keepOrder = false) {
     const track = document.getElementById(trackId);
     if (!track) return;
 
-    const shuffled = shuffleImages(imageList);
-    const doubled = shuffled.concat(shuffled);
+    const list = keepOrder ? imageList.slice() : shuffleImages(imageList);
+    const doubled = list.concat(list);
 
     doubled.forEach(function (item) {
         const figure = document.createElement("div");
