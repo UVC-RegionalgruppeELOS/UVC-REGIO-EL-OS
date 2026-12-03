@@ -750,3 +750,13 @@ form button[type="submit"]:hover,
     font-size: 0.9rem;
     line-height: 1.5;
 }
+/* --- Einzelbilder in Exponat-Boxen --- */
+.exponat-bild {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    display: block;
+    margin: 15px auto;
+    border-radius: 6px;
+    cursor: zoom-in;
+}
