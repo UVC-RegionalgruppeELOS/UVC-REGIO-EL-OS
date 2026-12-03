@@ -227,7 +227,6 @@ document.addEventListener("DOMContentLoaded", function () {
         { src: "Verl37.jpg", text: "Treffen Verl · 2026" },
         { src: "Verl38.jpg", text: "Treffen Verl · 2026" }
     ];
-     ];
     const museumImages = [
         { src: "OB33.png", text: "Deutsche Bundesbahn · OB33 · 1930er" },
         { src: "RhAp.png", text: "Deutsche Reichspost · RhAp · 1940er–1960er" },
