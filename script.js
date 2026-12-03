@@ -349,14 +349,14 @@ document.addEventListener("DOMContentLoaded", function () {
         { src: "WKZ Maulschlüssel.jpg", text: "Doppelmaulschlüssel-Satz · ca. 1935–1960" },
         { src: "WKZ Fettpressen.jpg", text: "Stoß- und Handfettpressen · ca. 1940–1960" }
     ];
-  const baumusterImages = [
-    { src: "bm-406.svg", text: "Baureihe 406 · 1963–1989" },
-    { src: "bm-406.svg", text: "Baureihe 406 · 1963–1989" },
-    { src: "bm-406.svg", text: "Baureihe 406 · 1963–1989" },
-    { src: "bm-406.svg", text: "Baureihe 406 · 1963–1989" },
-    { src: "bm-406.svg", text: "Baureihe 406 · 1963–1989" },
-    { src: "bm-406.svg", text: "Baureihe 406 · 1963–1989" }
-];
+     const baumusterImages = [
+        { src: "bm-411.svg", text: "Baureihe 411 · 1956–1974" },
+        { src: "bm-406.svg", text: "Baureihe 406 · 1963–1989" },
+        { src: "bm-411.svg", text: "Baureihe 411 · 1956–1974" },
+        { src: "bm-406.svg", text: "Baureihe 406 · 1963–1989" },
+        { src: "bm-411.svg", text: "Baureihe 411 · 1956–1974" },
+        { src: "bm-406.svg", text: "Baureihe 406 · 1963–1989" }
+    ];
 
     buildSeamlessMarquee("unimogScroll", unimogImages);
     buildSeamlessMarquee("museumScroll", museumImages);
