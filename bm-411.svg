@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 230" width="460" height="230">
+  <g fill="none" stroke="#1a1a1a" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Bodenlinie -->
+    <line x1="55" y1="204" x2="405" y2="204" stroke-width="1.5" stroke="#666666"/>
+
+    <!-- Reserverad liegend unter der Pritsche -->
+    <rect x="215" y="131" width="58" height="12" rx="5" fill="#ffffff" stroke-width="2"/>
+    <line x1="227" y1="131" x2="227" y2="143" stroke-width="1.2"/>
+    <line x1="261" y1="131" x2="261" y2="143" stroke-width="1.2"/>
+
+    <!-- Hinterer Unterfahrschutz / Spritzschutz -->
+    <path d="M 276 150 L 368 150 L 370 175" stroke-width="1.9"/>
+    <line x1="284" y1="154" x2="362" y2="154" stroke-width="1.3"/>
+
+    <!-- Geschwungener Unimog-Kröpfrahmen (kompakterer 2120 mm Radstand) -->
+    <path d="M 78 143
+             L 104 143
+             Q 136 129 168 144
+             L 196 158
+             L 242 158
+             L 272 143
+             Q 310 128 346 143
+             L 374 143
+             L 374 149
+             L 344 149
+             Q 310 135 276 149
+             L 244 165
+             L 194 165
+             L 164 150
+             Q 136 136 106 149
+             L 78 149 Z" fill="#ffffff" stroke-width="2"/>
+
+    <!-- Hintere Anhängerkupplung (Fangmaul + Steckbolzen) -->
+    <rect x="371" y="143" width="5" height="13" rx="1" fill="#ffffff" stroke-width="1.7"/>
+    <path d="M 376 145 L 385 144 L 385 148 L 379 148 M 376 153 L 385 154 L 385 150 L 379 150" stroke-width="1.7"/>
+    <line x1="382" y1="141" x2="382" y2="156" stroke-width="1.7"/>
+
+    <!-- Kraftstofftank / Getriebekasten in der Mitte -->
+    <rect x="200" y="149" width="36" height="19" rx="1.5" fill="#ffffff" stroke-width="1.7"/>
+    <line x1="202" y1="151" x2="234" y2="166" stroke-width="1.2"/>
+    <line x1="234" y1="151" x2="202" y2="166" stroke-width="1.2"/>
+
+    <!-- Schubrohre & Auspuffrohr vor dem Hinterrad -->
+    <line x1="162" y1="167" x2="201" y2="163" stroke-width="2.8"/>
+    <line x1="235" y1="163" x2="300" y2="167" stroke-width="2.8"/>
+    <path d="M 244 162 L 266 167 L 262 174" stroke-width="2"/>
+
+    <!-- Pritsche (kompakter als beim 406, durchgehende Bordwand mit 3 Längssicken) -->
+    <rect x="220" y="99" width="154" height="31" fill="#ffffff" stroke-width="2.1"/>
+    <line x1="220" y1="103" x2="374" y2="103" stroke-width="1.2"/>
+    <rect x="226" y="106.5" width="142" height="3" rx="1.2" stroke-width="1.1"/>
+    <rect x="226" y="113.5" width="142" height="3" rx="1.2" stroke-width="1.1"/>
+    <rect x="226" y="120.5" width="142" height="3" rx="1.2" stroke-width="1.1"/>
+    <line x1="220" y1="126.5" x2="374" y2="126.5" stroke-width="1.2"/>
+    <!-- Eckrungen vorn & hinten -->
+    <rect x="218" y="97" width="4.5" height="36" fill="#ffffff" stroke-width="1.7"/>
+    <rect x="371" y="97" width="4.5" height="36" fill="#ffffff" stroke-width="1.7"/>
+    <!-- Pritschen-Unterbau -->
+    <line x1="220" y1="133" x2="374" y2="133" stroke-width="1.5"/>
+    <line x1="298" y1="133" x2="298" y2="142" stroke-width="1.8"/>
+    <line x1="358" y1="133" x2="358" y2="143" stroke-width="1.8"/>
+
+    <!-- Typisches Westfalia-Ganzstahlfahrerhaus (Unimog 411) mit abgerundeter Dachkontur -->
+    <path d="M 88 143
+             L 88 122
+             Q 92 103 134 96
+             L 148 56
+             Q 152 48 164 48
+             L 202 48
+             Q 211 48 211 58
+             L 211 143 Z" fill="#ffffff" stroke-width="2.3"/>
+
+    <!-- Gewölbte Dachrinne typisch für Westfalia-Kabine -->
+    <path d="M 146 58 Q 152 52 164 52 L 210 52" stroke-width="1.5"/>
+
+    <!-- Frontmaske, runde Hauben-Oberlinie & 3 schräge Lüftungsschlitze in der Seite -->
+    <path d="M 89 128 Q 112 117 134 106 L 211 106" stroke-width="1.7"/>
+    <line x1="134" y1="96" x2="211" y2="96" stroke-width="1.4"/>
+    <!-- 3 typische 411-Lüftungsschlitze an der Haubenseite -->
+    <line x1="115" y1="106" x2="115" y2="115" stroke-width="1.6"/>
+    <line x1="120" y1="105" x2="120" y2="114" stroke-width="1.6"/>
+    <line x1="125" y1="104" x2="125" y2="113" stroke-width="1.6"/>
+
+    <!-- Dreiecksfenster mit senkrechtem Steg & Seitenfenster mit abgerundeter oberer Hinterecke -->
+    <path d="M 151 93 L 160 56 L 165 56 L 165 93 Z" stroke-width="1.6"/>
+    <path d="M 169 56 L 196 56 Q 202 56 202 63 L 202 93 L 169 93 Z" stroke-width="1.9"/>
+
+    <!-- Lenkrad nach vorne geneigt -->
+    <line x1="150" y1="81" x2="159" y2="92" stroke-width="1.9"/>
+    <line x1="146" y1="83" x2="154" y2="78" stroke-width="2.1"/>
+
+    <!-- Typische hoch ausgeschnittene 411-Tür mit Versprung an der Fensterunterkante -->
+    <path d="M 143 96
+             L 150 94
+             L 159 55
+             L 204 55
+             L 205 94
+             L 207 96
+             L 207 139
+             L 143 139 Z" stroke-width="1.6"/>
+    <!-- Türgriff & außenliegende Scharniere -->
+    <line x1="191" y1="111" x2="201" y2="111" stroke-width="2.2"/>
+    <rect x="140" y="105" width="4.5" height="3.5" fill="#1a1a1a" stroke-width="1"/>
+    <rect x="140" y="123" width="4.5" height="3.5" fill="#1a1a1a" stroke-width="1"/>
+
+    <!-- Außenspiegel vorn am Holm (runder/ovaler 411-Spiegel) -->
+    <line x1="142" y1="68" x2="142" y2="101" stroke-width="1.5"/>
+    <line x1="142" y1="95" x2="147" y2="95" stroke-width="1.4"/>
+    <ellipse cx="140" cy="72" rx="3.2" ry="5.5" fill="#ffffff" stroke-width="1.6"/>
+
+    <!-- Vordere Stoßstange & Zugmaul -->
+    <rect x="73" y="139" width="17" height="10" rx="1.5" fill="#ffffff" stroke-width="2"/>
+    <path d="M 73 141 L 65 141 L 65 143.5 L 70 143.5 M 73 147 L 65 147 L 65 144.5 L 70 144.5" stroke-width="1.7"/>
+    <line x1="68" y1="138" x2="68" y2="149" stroke-width="1.7"/>
+
+    <!-- Freistehender/angesetzter Rundscheinwerfer (typisches 411-Gesicht!) -->
+    <ellipse cx="87" cy="123" rx="4" ry="6" fill="#ffffff" stroke-width="1.8"/>
+
+    <!-- Vorderer Kotflügel (etwas schlanker über den 18-Zoll-Rädern) -->
+    <path d="M 85 142 A 50 45 0 0 1 184 150" stroke-width="2.8"/>
+    <path d="M 91 144 A 44 39 0 0 1 178 151" stroke-width="1.4"/>
+
+    <!-- Vorderrad (kompaktere 18-Zoll-Dimension: x=136, y=167, r=36) -->
+    <circle cx="136" cy="167" r="36" stroke-width="3" stroke-dasharray="5.5 3.8"/>
+    <circle cx="136" cy="167" r="34" fill="#ffffff" stroke-width="2.3"/>
+    <circle cx="136" cy="167" r="30" stroke-width="1.1"/>
+    <circle cx="136" cy="167" r="15.5" stroke-width="1.9"/>
+    <circle cx="136" cy="167" r="10.5" stroke-width="1.1" stroke-dasharray="2 2.8"/>
+    <circle cx="136" cy="167" r="6" stroke-width="1.7"/>
+
+    <!-- Hinterrad (x=310, y=167, r=36) -->
+    <circle cx="310" cy="167" r="36" stroke-width="3" stroke-dasharray="5.5 3.8"/>
+    <circle cx="310" cy="167" r="34" fill="#ffffff" stroke-width="2.3"/>
+    <circle cx="310" cy="167" r="30" stroke-width="1.1"/>
+    <circle cx="310" cy="167" r="15.5" stroke-width="1.9"/>
+    <circle cx="310" cy="167" r="10.5" stroke-width="1.1" stroke-dasharray="2 2.8"/>
+    <circle cx="310" cy="167" r="6" stroke-width="1.7"/>
+  </g>
+</svg>
