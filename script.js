@@ -350,7 +350,6 @@ document.addEventListener("DOMContentLoaded", function () {
         { src: "WKZ Maulschlüssel.jpg", text: "Doppelmaulschlüssel-Satz · ca. 1935–1960" },
         { src: "WKZ Fettpressen.jpg", text: "Stoß- und Handfettpressen · ca. 1940–1960" }
     ];
-
     const baumusterImages = [
         { src: "BM-70200.jpg", text: "Baureihe 70200 · 1948–1951" },
         { src: "BM-2010.jpg", text: "Baureihe 2010 · 1951–1953" }
@@ -360,7 +359,6 @@ document.addEventListener("DOMContentLoaded", function () {
     buildSeamlessMarquee("unimogScroll", unimogImages);
     buildSeamlessMarquee("museumScroll", museumImages);
     buildSeamlessMarquee("baumusterScroll", baumusterImages, true);
-    buildSeamlessMarquee("baumusterMarquee", baumusterImages, true);
     initInternArea();
 });
 
@@ -403,6 +401,4 @@ function checkPW() {
 function logout() {
     localStorage.removeItem("uvcLoggedIn");
     window.location.href = "index.html";
-}
-
 }
