@@ -373,24 +373,26 @@ function initInternArea() {
     if (!loginBox || !content) return;
 
     if (localStorage.getItem("uvcLoggedIn") === "true") {
-        loginBox.style.display = "none";
-        content.style.display = "block";
+        loginBox.classList.add("hidden");
+        content.classList.remove("hidden");
     }
 }
 
 function checkPW() {
     const pwInput = document.getElementById("pw");
     const errorMsg = document.getElementById("loginError");
-    if (!pwInput) return;
+    const loginBox = document.getElementById("loginBox");
+    const content = document.getElementById("content");
+    if (!pwInput || !loginBox || !content) return;
 
     if (pwInput.value === "unimog2026") {
         localStorage.setItem("uvcLoggedIn", "true");
-        document.getElementById("loginBox").style.display = "none";
-        document.getElementById("content").style.display = "block";
-        if (errorMsg) errorMsg.style.display = "none";
+        loginBox.classList.add("hidden");
+        content.classList.remove("hidden");
+        if (errorMsg) errorMsg.classList.add("hidden");
     } else {
         if (errorMsg) {
-            errorMsg.style.display = "block";
+            errorMsg.classList.remove("hidden");
         } else {
             alert("Falsches Passwort");
         }
