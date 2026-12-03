@@ -227,6 +227,7 @@ document.addEventListener("DOMContentLoaded", function () {
         { src: "Verl37.jpg", text: "Treffen Verl · 2026" },
         { src: "Verl38.jpg", text: "Treffen Verl · 2026" }
     ];
+     ];
     const museumImages = [
         { src: "OB33.png", text: "Deutsche Bundesbahn · OB33 · 1930er" },
         { src: "RhAp.png", text: "Deutsche Reichspost · RhAp · 1940er–1960er" },
@@ -308,14 +309,6 @@ document.addEventListener("DOMContentLoaded", function () {
         { src: "VHS Abus 465-60.jpg", text: "ABUS · Modell 465-60 · ca. 1960er" },
         { src: "VHS Abus rot.jpg", text: "ABUS · Vorhängeschloss rot · ca. 1970er" },
         { src: "VHS Goldfarbend.jpg", text: "Messing-Minischloss · Zylinder · ca. 1980er" },
-        { src: "AB 1.jpg", text: "Keramikaschenbecher · 1950er" },
-        { src: "AB 2.jpg", text: "Schwarzer Glasaschenbecher · 1960er" },
-        { src: "AB 3.jpg", text: "Metallaschenbecher emailliert · 1950–1960" },
-        { src: "AB 4.jpg", text: "Glasaschenbecher · Vogelpark Bad Rothenfelde · 1970er" },
-        { src: "AB 5.jpg", text: "Dreieckiger Glasaschenbecher · 1960er" },
-        { src: "AB 6.jpg", text: "Quadratischer Glasaschenbecher · 1950–1960" },
-        { src: "AB 7.jpg", text: "Glasaschenbecher mit Metallhalterung · 1960er" },
-        { src: "Büro Schreibmaschine.jpg", text: "Mechanische Schreibmaschine · 1950er" },
         { src: "Büro Hefter.jpg", text: "Skrebba · Mechanischer Hefter · 1950–1960" },
         { src: "Büro Aschenbecher.jpg", text: "Büro-Aschenbecher aus Alabaster · 1950er" },
         { src: "Büro Füller.jpg", text: "Tropen · Füllfederhalter „Gold“ · 1960er" },
@@ -358,8 +351,16 @@ document.addEventListener("DOMContentLoaded", function () {
         { src: "WKZ Fettpressen.jpg", text: "Stoß- und Handfettpressen · ca. 1940–1960" }
     ];
 
+    const baumusterImages = [
+        { src: "BM-70200.jpg", text: "Baureihe 70200 · 1948–1951" },
+        { src: "BM-2010.jpg", text: "Baureihe 2010 · 1951–1953" }
+        // Hier deine genauen Baureihen-Dateinamen eintragen
+    ];
+
     buildSeamlessMarquee("unimogScroll", unimogImages);
     buildSeamlessMarquee("museumScroll", museumImages);
+    buildSeamlessMarquee("baumusterScroll", baumusterImages, true);
+    buildSeamlessMarquee("baumusterMarquee", baumusterImages, true);
     initInternArea();
 });
 
@@ -402,4 +403,6 @@ function checkPW() {
 function logout() {
     localStorage.removeItem("uvcLoggedIn");
     window.location.href = "index.html";
+}
+
 }
