@@ -1,0 +1,105 @@
+<svg xmlns="http://w3.org" viewBox="0 0 640 330" width="640" height="330">
+  <g fill="none" stroke="#111111" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Bodenlinie -->
+    <line x1="20" y1="310" x2="620" y2="310" stroke="#888888" stroke-width="1"/>
+
+    <!-- DIN-Frontanbauplatte & kräftige SBU-Stoßstange mit Rangierkupplung (Gesamtlänge 455px: x=92..547) -->
+    <path d="M85 218 H93 V254 H85 Z" fill="#ffffff" stroke-width="1.45"/>
+    <path d="M93 233 H112 V253 H93 Z" fill="#ffffff" stroke-width="1.75"/>
+    <rect x="80" y="238" width="5" height="10" fill="#ffffff" stroke-width="1.2"/>
+    <line x1="93" y1="252" x2="132" y2="262" stroke-width="1.35"/>
+
+    <!-- Kräftiger Leiterrahmen, Kraftstofftank mit Spannbändern & Druckluftkessel -->
+    <line x1="112" y1="238" x2="542" y2="238" stroke-width="2.7"/>
+    <rect x="266" y="226" width="64" height="38" rx="3" fill="#ffffff" stroke-width="1.45"/>
+    <line x1="281" y1="226" x2="281" y2="264" stroke-width="1"/>
+    <line x1="315" y1="226" x2="315" y2="264" stroke-width="1"/>
+    <rect x="294" y="223" width="8" height="3" fill="#ffffff" stroke-width="1"/>
+    <rect x="336" y="232" width="32" height="20" rx="9" fill="#ffffff" stroke-width="1.25"/>
+    <!-- Hecktraverse & Anhängerkupplung -->
+    <path d="M534 231 H547 V251 H534 Z" fill="#ffffff" stroke-width="1.65"/>
+    <path d="M547 237 H554 V245 H547" stroke-width="1.3"/>
+
+    <!-- Markanter SBU-Luftansaugschnorchel mit Zyklon-Vorabscheider hinter der Kabine -->
+    <path d="M316 232 V56 H325 V232" fill="#ffffff" stroke-width="1.3"/>
+    <rect x="313" y="45" width="15" height="11" rx="2" fill="#ffffff" stroke-width="1.25"/>
+    <line x1="313" y1="49" x2="328" y2="49" stroke-width="0.9"/>
+
+    <!-- SBU-Stahlpritsche mit Hilfsrahmen & Kippzylinder-Spalt (Länge 215px: x=330..545, y=174..218) -->
+    <rect x="330" y="174" width="215" height="44" fill="#ffffff" stroke-width="1.85"/>
+    <line x1="330" y1="186" x2="545" y2="186" stroke-width="0.95"/>
+    <line x1="330" y1="207" x2="545" y2="207" stroke-width="0.95"/>
+    <line x1="402" y1="174" x2="402" y2="224" stroke-width="1.1"/>
+    <line x1="474" y1="174" x2="474" y2="224" stroke-width="1.1"/>
+    <line x1="334" y1="218" x2="541" y2="218" stroke-width="1.55"/>
+    <line x1="338" y1="224" x2="538" y2="224" stroke-width="1.25"/>
+
+    <!-- Kantige SBU-Kabine Baureihe 424 (Gesamthöhe 263px: y=47..232) -->
+    <path d="M106 226 V164 L112 152 L192 146 L208 54 C210 49 216 47 228 47 H308 C313 47 315 50 315 56 V232 H244 V220 Z" fill="#ffffff" stroke-width="1.95"/>
+    <!-- Dachkante / Sonnenblende & seitliche Sicke -->
+    <path d="M203 55 H315" stroke-width="1.2"/>
+    <line x1="112" y1="158" x2="192" y2="152" stroke-width="1"/>
+    <!-- Kantiger Kühlergrill, Rechteckscheinwerfer & Blinker -->
+    <rect x="106" y="182" width="7" height="16" rx="1.5" fill="#ffffff" stroke-width="1.4"/>
+    <rect x="118" y="168" width="9" height="6" rx="1" fill="#ffffff" stroke-width="1"/>
+    <!-- Lufteinlass-Gitter seitlich an der Haube -->
+    <rect x="148" y="163" width="24" height="12" rx="1" stroke-width="0.95"/>
+    <line x1="154" y1="163" x2="154" y2="175" stroke-width="0.85"/>
+    <line x1="160" y1="163" x2="160" y2="175" stroke-width="0.85"/>
+    <line x1="166" y1="163" x2="166" y2="175" stroke-width="0.85"/>
+
+    <!-- Großer SBU-Außenspiegel am Doppelbügel -->
+    <polyline points="205,74 186,71 186,126 200,128" stroke-width="1.15"/>
+    <rect x="181" y="82" width="7" height="24" rx="1.5" fill="#ffffff" stroke-width="1.25"/>
+
+    <!-- Kantige SBU-Tür mit großer Scheibe, Scharnieren & Griffmulde -->
+    <path d="M218 63 H305 V226 H246 V212 H218 Z" stroke-width="1.15"/>
+    <path d="M224 69 H298 V138 H224 Z" stroke-width="1.35"/>
+    <line x1="248" y1="69" x2="248" y2="138" stroke-width="1"/>
+    <rect x="215" y="144" width="3.5" height="7" stroke-width="0.9"/>
+    <rect x="215" y="192" width="3.5" height="7" stroke-width="0.9"/>
+    <rect x="284" y="156" width="13" height="5" rx="1" stroke-width="1.2"/>
+
+    <!-- Zweistufiger SBU-Einstieg mit Lochblech-Optik -->
+    <path d="M248 232 V258 H292 V232" stroke-width="1.35"/>
+    <line x1="248" y1="245" x2="292" y2="245" stroke-width="1.15"/>
+
+    <!-- Kantig ausgestellte SBU-Kotflügel vorn & hinten -->
+    <path d="M118 228 L128 190 L150 176 H204 L226 192 L238 232 H224 L214 202 L198 192 H156 L140 202 L131 232 Z" fill="#ffffff" stroke-width="1.75"/>
+    <path d="M385 230 L398 196 L420 186 H464 L486 196 L499 230" fill="#ffffff" stroke-width="1.75"/>
+    <path d="M392 230 L403 201 L423 192 H461 L481 201 L492 230" stroke-width="0.95"/>
+
+    <!-- Vorderrad (12.5-20 / 14.5-20 -> R=52px, 8-Loch-Steilschulterfelge & Portal-Radnabe, Radstand 265px: VA x=177, HA x=442) -->
+    <circle cx="177" cy="258" r="52" fill="#ffffff" stroke-width="2.15"/>
+    <circle cx="177" cy="258" r="44" stroke-width="1" stroke-dasharray="5 3.5"/>
+    <circle cx="177" cy="258" r="26.5" fill="#ffffff" stroke-width="1.65"/>
+    <circle cx="177" cy="258" r="22" stroke-width="0.95"/>
+    <circle cx="177" cy="258" r="12.5" fill="#ffffff" stroke-width="1.5"/>
+    <circle cx="177" cy="258" r="5.5" fill="#111111"/>
+    <!-- 8 Radbolzen -->
+    <circle cx="177" cy="240.5" r="1.4" fill="#111111"/>
+    <circle cx="189.4" cy="245.6" r="1.4" fill="#111111"/>
+    <circle cx="194.5" cy="258" r="1.4" fill="#111111"/>
+    <circle cx="189.4" cy="270.4" r="1.4" fill="#111111"/>
+    <circle cx="177" cy="275.5" r="1.4" fill="#111111"/>
+    <circle cx="164.6" cy="270.4" r="1.4" fill="#111111"/>
+    <circle cx="159.5" cy="258" r="1.4" fill="#111111"/>
+    <circle cx="164.6" cy="245.6" r="1.4" fill="#111111"/>
+
+    <!-- Hinterrad (Mittelpunkt 442, 258) -->
+    <circle cx="442" cy="258" r="52" fill="#ffffff" stroke-width="2.15"/>
+    <circle cx="442" cy="258" r="44" stroke-width="1" stroke-dasharray="5 3.5"/>
+    <circle cx="442" cy="258" r="26.5" fill="#ffffff" stroke-width="1.65"/>
+    <circle cx="442" cy="258" r="22" stroke-width="0.95"/>
+    <circle cx="442" cy="258" r="12.5" fill="#ffffff" stroke-width="1.5"/>
+    <circle cx="442" cy="258" r="5.5" fill="#111111"/>
+    <circle cx="442" cy="240.5" r="1.4" fill="#111111"/>
+    <circle cx="454.4" cy="245.6" r="1.4" fill="#111111"/>
+    <circle cx="459.5" cy="258" r="1.4" fill="#111111"/>
+    <circle cx="454.4" cy="270.4" r="1.4" fill="#111111"/>
+    <circle cx="442" cy="275.5" r="1.4" fill="#111111"/>
+    <circle cx="429.6" cy="270.4" r="1.4" fill="#111111"/>
+    <circle cx="424.5" cy="258" r="1.4" fill="#111111"/>
+    <circle cx="429.6" cy="245.6" r="1.4" fill="#111111"/>
+  </g>
+</svg>
