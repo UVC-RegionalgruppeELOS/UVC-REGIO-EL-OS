@@ -349,13 +349,18 @@ document.addEventListener("DOMContentLoaded", function () {
         { src: "WKZ Maulschlüssel.jpg", text: "Doppelmaulschlüssel-Satz · ca. 1935–1960" },
         { src: "WKZ Fettpressen.jpg", text: "Stoß- und Handfettpressen · ca. 1940–1960" }
     ];
-     const baumusterImages = [
-        { src: "bm-411.svg", text: "Baureihe 411 · 1956–1974" },
-        { src: "bm-406.svg", text: "Baureihe 406 · 1963–1989" },
-        { src: "bm-411.svg", text: "Baureihe 411 · 1956–1974" },
-        { src: "bm-406.svg", text: "Baureihe 406 · 1963–1989" },
-        { src: "bm-411.svg", text: "Baureihe 411 · 1956–1974" },
-        { src: "bm-406.svg", text: "Baureihe 406 · 1963–1989" }
+   const baumusterImages = [
+    { src: "bm-401.svg", caption: "Baureihe 401 · 1953–1956" },
+    { src: "bm-404.svg", caption: "Baureihe 404 · 1955–1980" },
+    { src: "bm-411.svg", caption: "Baureihe 411 · 1956–1974" },
+    { src: "bm-406.svg", caption: "Baureihe 406 · 1963–1989" },
+    { src: "bm-421.svg", caption: "Baureihe 421 · 1966–1989" },
+    { src: "bm-435.svg", caption: "Baureihe 435 · 1975–1993" },
+    { src: "bm-424.svg", caption: "Baureihe 424 · 1976–1988" },
+    { src: "bm-437.svg", caption: "Baureihe 437 · ab 1988" },
+    { src: "bm-405.svg", caption: "Baureihe 405 · ab 2000" }
+];
+
     ];
 
     buildSeamlessMarquee("unimogScroll", unimogImages);
