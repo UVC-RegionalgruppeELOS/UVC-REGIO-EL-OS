@@ -821,3 +821,35 @@ form button[type="submit"]:hover,
     font-size: 0.75rem;
     padding: 3px 6px;
 }
+/* =========================================================
+   Baureihen-Bildlaufleiste – Maßstabsgetreue Größenverhältnisse
+   ========================================================= */
+
+#baumusterMarquee {
+    --baumuster-hoehe: 105px; /* Hier bei Bedarf noch schmaler oder höher stellen */
+}
+
+#baumusterMarquee .marquee-item {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    height: calc(var(--baumuster-hoehe) + 26px);
+}
+
+#baumusterMarquee .marquee-item img {
+    height: var(--baumuster-hoehe);
+    width: auto;
+    object-fit: contain;
+    margin-top: auto;
+}
+
+/* Exakte Höhen-Abstufung nach Original-Werksmaßen */
+#baumusterMarquee img[src="bm-401.jpg"] { height: calc(var(--baumuster-hoehe) * 0.71); }
+#baumusterMarquee img[src="bm-411.jpg"] { height: calc(var(--baumuster-hoehe) * 0.73); }
+#baumusterMarquee img[src="bm-421.jpg"] { height: calc(var(--baumuster-hoehe) * 0.76); }
+#baumusterMarquee img[src="bm-404.jpg"] { height: calc(var(--baumuster-hoehe) * 0.80); }
+#baumusterMarquee img[src="bm-406.jpg"] { height: calc(var(--baumuster-hoehe) * 0.80); }
+#baumusterMarquee img[src="bm-424.jpg"] { height: calc(var(--baumuster-hoehe) * 0.90); }
+#baumusterMarquee img[src="bm-435.jpg"] { height: calc(var(--baumuster-hoehe) * 0.92); }
+#baumusterMarquee img[src="bm-437.jpg"] { height: calc(var(--baumuster-hoehe) * 0.93); }
+#baumusterMarquee img[src="bm-405.jpg"] { height: calc(var(--baumuster-hoehe) * 1.00); }
