@@ -1,0 +1,97 @@
+<svg xmlns="http://w3.org" viewBox="0 0 640 330" width="640" height="330">
+  <g fill="none" stroke="#111111" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Bodenlinie -->
+    <line x1="20" y1="310" x2="620" y2="310" stroke="#888888" stroke-width="1"/>
+
+    <!-- DIN-Frontanbauplatte & Stoßstange mit Rangierkupplung (Gesamtlänge 402px: x=116..518) -->
+    <path d="M110 230 H117 V257 H110 Z" fill="#ffffff" stroke-width="1.35"/>
+    <path d="M117 241 H133 V256 H117 Z" fill="#ffffff" stroke-width="1.65"/>
+    <rect x="105" y="245" width="5" height="8" fill="#ffffff" stroke-width="1.15"/>
+    <line x1="117" y1="255" x2="148" y2="263" stroke-width="1.25"/>
+
+    <!-- Leiterrahmen, Kraftstofftank & Druckluftkessel zwischen den Achsen -->
+    <line x1="133" y1="246" x2="514" y2="246" stroke-width="2.4"/>
+    <rect x="272" y="238" width="48" height="30" rx="2.5" fill="#ffffff" stroke-width="1.35"/>
+    <line x1="284" y1="238" x2="284" y2="268" stroke-width="0.95"/>
+    <line x1="308" y1="238" x2="308" y2="268" stroke-width="0.95"/>
+    <rect x="292" y="235" width="7" height="3" fill="#ffffff" stroke-width="0.95"/>
+    <rect x="326" y="242" width="24" height="16" rx="7" fill="#ffffff" stroke-width="1.15"/>
+    <!-- Hecktraverse & Anhängerkupplung -->
+    <path d="M506 240 H518 V256 H506 Z" fill="#ffffff" stroke-width="1.55"/>
+    <path d="M518 245 H524 V252 H518" stroke-width="1.25"/>
+
+    <!-- Luftfilter- / Auspuffrohr hinter dem Fahrerhaus -->
+    <path d="M318 240 V148 H323 V240" fill="#ffffff" stroke-width="1.15"/>
+    <rect x="316" y="142" width="9" height="6" rx="1" fill="#ffffff" stroke-width="1.05"/>
+
+    <!-- Kompakte 421-Stahlpritsche mit Hilfsrahmen (Länge 186px: x=330..516, y=191..230) -->
+    <rect x="330" y="191" width="186" height="39" fill="#ffffff" stroke-width="1.75"/>
+    <line x1="330" y1="201" x2="516" y2="201" stroke-width="0.9"/>
+    <line x1="330" y1="220" x2="516" y2="220" stroke-width="0.9"/>
+    <line x1="392" y1="191" x2="392" y2="235" stroke-width="1.05"/>
+    <line x1="454" y1="191" x2="454" y2="235" stroke-width="1.05"/>
+    <line x1="334" y1="230" x2="512" y2="230" stroke-width="1.45"/>
+    <line x1="338" y1="235" x2="509" y2="235" stroke-width="1.15"/>
+
+    <!-- 421-Ganzstahl-Fahrerhaus: kompakter als 406, kürzere Haube (Gesamthöhe 223px: y=87..241) -->
+    <path d="M128 232 V195 C128 180 141 172 168 168 L204 163 L218 98 C220 90 230 87 251 87 H301 C311 87 316 93 316 103 V241 H252 V231 Z" fill="#ffffff" stroke-width="1.85"/>
+    <!-- Dachkante & kleine Lüftungshutze -->
+    <path d="M216 100 C233 95 297 95 316 101" stroke-width="1"/>
+    <path d="M186 165 L196 160 V164" stroke-width="1.1"/>
+    <!-- Frontscheinwerfer, Blinker & Haubensicke -->
+    <rect x="128" y="194" width="5.5" height="13" rx="2" fill="#ffffff" stroke-width="1.35"/>
+    <rect x="138" y="185" width="7.5" height="4.5" rx="1" fill="#ffffff" stroke-width="0.95"/>
+    <line x1="143" y1="179" x2="204" y2="171" stroke-width="0.95"/>
+    <line x1="160" y1="173.5" x2="171" y2="172" stroke-width="1.4"/>
+
+    <!-- Außenspiegel am Bügelarm -->
+    <polyline points="217,125 201,122 201,152 212,154" stroke-width="1.05"/>
+    <rect x="197" y="130" width="5.5" height="14.5" rx="1.5" fill="#ffffff" stroke-width="1.15"/>
+
+    <!-- Tür mit Ausstellfenster, Scharnieren & Bügelgriff -->
+    <path d="M229 107 H306 V236 H254 V223 H229 Z" stroke-width="1.1"/>
+    <path d="M235 113 H299 V160 H235 Z" stroke-width="1.25"/>
+    <line x1="256" y1="113" x2="256" y2="160" stroke-width="0.95"/>
+    <rect x="226" y="164" width="3.5" height="6.5" stroke-width="0.85"/>
+    <rect x="226" y="208" width="3.5" height="6.5" stroke-width="0.85"/>
+    <line x1="286" y1="177" x2="299" y2="177" stroke-width="1.45"/>
+
+    <!-- Einstieg unter der Tür -->
+    <path d="M256 241 V258 H292 V241" stroke-width="1.25"/>
+    <line x1="256" y1="249" x2="292" y2="249" stroke-width="1"/>
+
+    <!-- 421-Kotflügel vorn & hinten -->
+    <path d="M140 234 L148 205 C159 194 176 190 194 190 C214 190 231 196 240 211 L248 241 H236 C228 219 214 205 194 205 C172 205 157 219 151 239 Z" fill="#ffffff" stroke-width="1.7"/>
+    <path d="M369 240 C376 213 395 202 419 202 C443 202 462 213 469 240" fill="#ffffff" stroke-width="1.65"/>
+    <path d="M375 240 C381 217 398 207 419 207 C440 207 457 217 463 240" stroke-width="0.9"/>
+
+    <!-- Vorderrad (10.5-18 / 10.5-20 -> R=45px, 6-Loch-Scheibenfelge, Radstand 225px: VA x=194, HA x=419) -->
+    <circle cx="194" cy="265" r="45" fill="#ffffff" stroke-width="2.05"/>
+    <circle cx="194" cy="265" r="38" stroke-width="0.95" stroke-dasharray="4.5 3.5"/>
+    <circle cx="194" cy="265" r="23.5" fill="#ffffff" stroke-width="1.55"/>
+    <circle cx="194" cy="265" r="19" stroke-width="0.85"/>
+    <circle cx="194" cy="265" r="10.5" fill="#ffffff" stroke-width="1.45"/>
+    <circle cx="194" cy="265" r="4.2" fill="#111111"/>
+    <!-- 6 Radbolzen -->
+    <circle cx="194" cy="250" r="1.35" fill="#111111"/>
+    <circle cx="207" cy="257.5" r="1.35" fill="#111111"/>
+    <circle cx="207" cy="272.5" r="1.35" fill="#111111"/>
+    <circle cx="194" cy="280" r="1.35" fill="#111111"/>
+    <circle cx="181" cy="272.5" r="1.35" fill="#111111"/>
+    <circle cx="181" cy="257.5" r="1.35" fill="#111111"/>
+
+    <!-- Hinterrad (Mittelpunkt 419, 265) -->
+    <circle cx="419" cy="265" r="45" fill="#ffffff" stroke-width="2.05"/>
+    <circle cx="419" cy="265" r="38" stroke-width="0.95" stroke-dasharray="4.5 3.5"/>
+    <circle cx="419" cy="265" r="23.5" fill="#ffffff" stroke-width="1.55"/>
+    <circle cx="419" cy="265" r="19" stroke-width="0.85"/>
+    <circle cx="419" cy="265" r="10.5" fill="#ffffff" stroke-width="1.45"/>
+    <circle cx="419" cy="265" r="4.2" fill="#111111"/>
+    <circle cx="419" cy="250" r="1.35" fill="#111111"/>
+    <circle cx="432" cy="257.5" r="1.35" fill="#111111"/>
+    <circle cx="432" cy="272.5" r="1.35" fill="#111111"/>
+    <circle cx="419" cy="280" r="1.35" fill="#111111"/>
+    <circle cx="406" cy="272.5" r="1.35" fill="#111111"/>
+    <circle cx="406" cy="257.5" r="1.35" fill="#111111"/>
+  </g>
+</svg>
