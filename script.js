@@ -354,7 +354,7 @@ document.addEventListener("DOMContentLoaded", function () {
     const baumusterImages = [
         { src: "bm-401.svg", text: "Baureihe 401 · 1953–1956" },
         { src: "bm-404.svg", text: "Baureihe 404 · 1955–1980" },
-        { src: "bm-411.svg", text: "Baureihe 411 · 1956–1974" },
+        { src: "bm-411.jpg", text: "Baureihe 411 · 1956–1974" },
         { src: "bm-406.svg", text: "Baureihe 406 · 1963–1989" },
         { src: "bm-421.svg", text: "Baureihe 421 · 1966–1989" },
         { src: "bm-435.svg", text: "Baureihe 435 · 1975–1993" },
