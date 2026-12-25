@@ -352,15 +352,15 @@ document.addEventListener("DOMContentLoaded", function () {
     ];
 
     const baumusterImages = [
-        { src: "bm-401.svg", text: "Baureihe 401 · 1953–1956" },
-        { src: "bm-404.svg", text: "Baureihe 404 · 1955–1980" },
+        { src: "bm-401.jpg", text: "Baureihe 401 · 1953–1956" },
+        { src: "bm-404.jpg", text: "Baureihe 404 · 1955–1980" },
         { src: "bm-411.jpg", text: "Baureihe 411 · 1956–1974" },
-        { src: "bm-406.svg", text: "Baureihe 406 · 1963–1989" },
-        { src: "bm-421.svg", text: "Baureihe 421 · 1966–1989" },
-        { src: "bm-435.svg", text: "Baureihe 435 · 1975–1993" },
-        { src: "bm-424.svg", text: "Baureihe 424 · 1976–1988" },
-        { src: "bm-437.svg", text: "Baureihe 437 · ab 1988" },
-        { src: "bm-405.svg", text: "Baureihe 405 · ab 2000" }
+        { src: "bm-406.jpg", text: "Baureihe 406 · 1963–1989" },
+        { src: "bm-421.jpg", text: "Baureihe 421 · 1966–1989" },
+        { src: "bm-435.jpg", text: "Baureihe 435 · 1975–1993" },
+        { src: "bm-424.jpg", text: "Baureihe 424 · 1976–1988" },
+        { src: "bm-437.jpg", text: "Baureihe 437 · ab 1988" },
+        { src: "bm-405.jpg", text: "Baureihe 405 · ab 2000" }
     ];
 
     buildSeamlessMarquee("unimogScroll", unimogImages);
