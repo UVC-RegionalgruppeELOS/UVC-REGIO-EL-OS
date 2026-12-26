@@ -3,26 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Museum Hof Blanke – Büro</title>
-
-    <meta name="description" content="Historische Bürogeräte und Schreibutensilien aus der Sammlung Hof Blanke: Schreibmaschine, Füller Tropen Gold, Hefter Skrebba, Kugelschreiber, Taschenrechner und mehr.">
-    <meta name="keywords" content="Museum Blanke, Büro, Schreibmaschine, Tropen Gold, Skrebba, Kugelschreiber, Taschenrechner, Pelikan, Aschenbecher, Schreibwaren">
+    <title>Büro &amp; Computertechnik – Museum Hof Blanke | UVC Regionalgruppe Emsland–Osnabrück</title>
+    <meta name="description" content="Historische Bürogeräte, Schreibutensilien und Datenträger im Museum Hof Blanke in Bad Laer-Müschen.">
     <meta name="author" content="UVC Regionalgruppe Emsland–Osnabrück">
-
-    <meta property="og:title" content="Museum Hof Blanke – Büro">
-    <meta property="og:description" content="Historische Bürogeräte und Schreibutensilien aus der Sammlung Hof Blanke.">
-    <meta property="og:type" content="article">
-    <meta property="og:url" content="https://github.io">
-
     <link rel="icon" href="favicon.ico" type="image/x-icon">
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
 </head>
-
 <body>
 
 <header>
-    <button class="menu-toggle" onclick="toggleMenu()">☰ Menü</button>
+    <button class="menu-toggle" onclick="toggleMenu()" aria-label="Menü öffnen oder schließen">☰ Menü</button>
     <nav id="mainNav">
         <a href="index.html">Start</a>
         <a href="programm.html">Programm</a>
@@ -39,107 +30,87 @@
 </header>
 
 <div class="container">
-    <h1>Museum Blanke – Büro</h1>
-    <p>
-        Diese Rubrik zeigt klassische Bürogeräte und Schreibutensilien aus mehreren Jahrzehnten – vom mechanischen Hefter bis zum programmierbaren Taschenrechner. 
-        <em>(Klicke auf ein Bild, um es zu vergrößern.)</em>
-    </p>
+    <h1>Museum Hof Blanke – Büro &amp; Computertechnik</h1>
+    <p>Klassische Schreib- und Bürogeräte sowie frühe Datenträger aus mehreren Jahrzehnten auf dem Hof Blanke in Bad Laer-Müschen.</p>
+
+    <dl class="datenblatt">
+        <dt>Standort:</dt>
+        <dd>Hof Blanke, Bad Laer – Ortsteil Müschen</dd>
+        <dt>Rubrik:</dt>
+        <dd>Büro, Schreibtechnik &amp; Datenträger</dd>
+        <dt>Umfang:</dt>
+        <dd><strong>12 dokumentierte Exponate</strong></dd>
+    </dl>
 
     <div class="box">
-        <img src="Büro Schreibmaschine.jpg" 
-             alt="Schreibmaschine" 
-             onclick="openLightbox('Büro Schreibmaschine.jpg')"
-             style="width: 100%; max-width: 420px; border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,0.15); margin-bottom: 14px; cursor: zoom-in; display: block;">
-        <h3>Schreibmaschine (ca. 1950er Jahre)</h3>
-        <p style="margin-bottom: 0;">
-            Mechanische Schreibmaschine mit Metallgehäuse und Rundtasten. 
-            Ein klassisches Beispiel für die Bürokommunikation vor der Computerzeit.
-        </p>
+        <img src="Büro Schreibmaschine.jpg" alt="Mechanische Schreibmaschine" class="exponat-bild" onclick="openLightbox('Büro Schreibmaschine.jpg')">
+        <h3>Mechanische Schreibmaschine (ca. 1950er Jahre)</h3>
+        <p>Tischschreibmaschine mit Metallgehäuse und runden Typentasten aus der Zeit vor dem elektronischen Büro.</p>
     </div>
 
     <div class="box">
-        <img src="Büro Hefter.jpg" 
-             alt="Hefter Skrebba" 
-             onclick="openLightbox('Büro Hefter.jpg')"
-             style="width: 100%; max-width: 420px; border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,0.15); margin-bottom: 14px; cursor: zoom-in; display: block;">
+        <img src="Büro Hefter.jpg" alt="Hefter Skrebba" class="exponat-bild" onclick="openLightbox('Büro Hefter.jpg')">
         <h3>Hefter Skrebba (ca. 1950–1960)</h3>
-        <p style="margin-bottom: 0;">
-            Mechanischer Hefter der Firma <strong>Skrebba</strong>.  
-            Das Unternehmen wurde 1921 von <strong>Otto Skrebba</strong> gegründet und entwickelte sich zu einem führenden Hersteller von Büroheftgeräten.
-        </p>
+        <p>Robuster Bürohefter des deutschen Traditionsherstellers Skrebba (gegründet 1921 von Otto Skrebba).</p>
     </div>
 
     <div class="box">
-        <img src="Büro Aschenbecher.jpg" 
-             alt="Aschenbecher Alabaster" 
-             onclick="openLightbox('Büro Aschenbecher.jpg')"
-             style="width: 100%; max-width: 420px; border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,0.15); margin-bottom: 14px; cursor: zoom-in; display: block;">
-        <h3>Aschenbecher aus Alabaster (ca. 1950er Jahre)</h3>
-        <p style="margin-bottom: 0;">
-            Schwerer, cremefarbener Aschenbecher aus <strong>Alabaster</strong>. 
-            Dieses Material war in den 1950er Jahren beliebt für dekorative Büroartikel.
-        </p>
+        <img src="Büro Aschenbecher.jpg" alt="Büro-Aschenbecher aus Alabaster" class="exponat-bild" onclick="openLightbox('Büro Aschenbecher.jpg')">
+        <h3>Büro-Aschenbecher aus Alabaster (ca. 1950er Jahre)</h3>
+        <p>Schwerer, cremefarbener Schreibtisch-Aschenbecher aus geschliffenem Alabaster.</p>
     </div>
 
     <div class="box">
-        <img src="Büro Füller.jpg" 
-             alt="Füller Tropen Gold" 
-             onclick="openLightbox('Büro Füller.jpg')"
-             style="width: 100%; max-width: 420px; border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,0.15); margin-bottom: 14px; cursor: zoom-in; display: block;">
+        <img src="Büro Füller.jpg" alt="Füllfederhalter Tropen Gold" class="exponat-bild" onclick="openLightbox('Büro Füller.jpg')">
         <h3>Füller Tropen „Gold“ (ca. 1960er Jahre)</h3>
-        <p style="margin-bottom: 0;">
-            Füllfederhalter der Marke <strong>Tropen</strong>, Modell <strong>„Tropen Gold“</strong>. 
-            Tropen war ein deutscher Hersteller robuster und preislich attraktiver Schreibgeräte.
-        </p>
+        <p>Klassischer Füllfederhalter der deutschen Schreibgerätemarke Tropen, Modellreihe „Tropen Gold“.</p>
     </div>
 
     <div class="box">
-        <img src="Büro Box.jpg" 
-             alt="Büro-Box" 
-             onclick="openLightbox('Büro Box.jpg')"
-             style="width: 100%; max-width: 420px; border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,0.15); margin-bottom: 14px; cursor: zoom-in; display: block;">
-        <h3>Büro-Box (ca. 1970er Jahre)</h3>
-        <p style="margin-bottom: 0;">
-            Rote Ablagebox mit schwarzem Metallraster – diente zur Aufbewahrung kleiner Büroartikel wie Büroklammern oder Radiergummis.
-        </p>
+        <img src="Büro Box.jpg" alt="Rote Büro-Box mit Metallraster" class="exponat-bild" onclick="openLightbox('Büro Box.jpg')">
+        <h3>Büro-Ablagebox (ca. 1970er Jahre)</h3>
+        <p>Rote Schreibtischbox mit schwarzem Metallgitter zur Aufbewahrung von Büroklammern und Kleinteilen.</p>
     </div>
 
     <div class="box">
-        <img src="Büro Pelikan.jpg" 
-             alt="Pelikan-Etui" 
-             onclick="openLightbox('Büro Pelikan.jpg')"
-             style="width: 100%; max-width: 420px; border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,0.15); margin-bottom: 14px; cursor: zoom-in; display: block;">
+        <img src="Büro Pelikan.jpg" alt="Metallisches Pelikan-Etui" class="exponat-bild" onclick="openLightbox('Büro Pelikan.jpg')">
         <h3>Pelikan-Etui (ca. 1970er Jahre)</h3>
-        <p style="margin-bottom: 0;">
-            Metallisches Etui der Marke <strong>Pelikan</strong> – bekannt für hochwertige Schreibwaren. 
-            Diente zur Aufbewahrung von Füllern oder Ersatzfedern.
-        </p>
+        <p>Metallenes Aufbewahrungsetui der Marke Pelikan für Füllfederhalter oder Ersatzfedern.</p>
     </div>
-
     <div class="box">
-        <img src="Büro 100 Kugelschreiber.jpg" 
-             alt="Kugelschreiber-Sammlung" 
-             onclick="openLightbox('Büro 100 Kugelschreiber.jpg')"
-             style="width: 100%; max-width: 420px; border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,0.15); margin-bottom: 14px; cursor: zoom-in; display: block;">
+        <img src="Büro 100 Kugelschreiber.jpg" alt="Kugelschreiber-Sammlung" class="exponat-bild" onclick="openLightbox('Büro 100 Kugelschreiber.jpg')">
         <h3>Kugelschreiber-Sammlung (20. Jahrhundert)</h3>
-        <p style="margin-bottom: 0;">
-            Sammlung von rund 100 Kugelschreibern aus verschiedenen Jahrzehnten. 
-            Sie zeigt die Vielfalt an Formen, Farben und Werbeaufdrucken.
-        </p>
+        <p>Sammlung von rund 100 historischen Kugelschreibern mit unterschiedlichen Formen, Farben und Werbeaufdrucken.</p>
     </div>
 
     <div class="box">
-        <img src="Büro Taschenrechner.jpg" 
-             alt="Taschenrechner Casio FX-790P" 
-             onclick="openLightbox('Büro Taschenrechner.jpg')"
-             style="width: 100%; max-width: 420px; border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,0.15); margin-bottom: 14px; cursor: zoom-in; display: block;">
-        <h3>Programmierbarer Taschenrechner Casio FX‑790P (Markteinführung 1985)</h3>
-        <p style="margin-bottom: 0;">
-            Elektronischer, programmierbarer Taschenrechner der Marke <strong>Casio</strong>, Made in Japan.  
-            Der FX‑790P wurde <strong>1985</strong> vorgestellt und ab <strong>1986</strong> regulär produziert.  
-            Die Firma <strong>Sharp</strong> brachte bereits 1977 den ersten programmierbaren Taschenrechner der Welt heraus – 
-            Casio folgte mit eigenen Modellen wie dem FX‑790P, der zu den beliebtesten Geräten seiner Zeit gehörte.
-        </p>
+        <img src="Büro Taschenrechner.jpg" alt="Programmierbarer Taschenrechner Casio FX-790P" class="exponat-bild" onclick="openLightbox('Büro Taschenrechner.jpg')">
+        <h3>Programmierbarer Taschenrechner Casio FX-790P (1985)</h3>
+        <p>Elektronischer, programmierbarer Taschenrechner von Casio (Made in Japan, vorgestellt 1985, reguläre Produktion ab 1986).</p>
+    </div>
+
+    <div class="box">
+        <img src="PC 5-25-Zoll Disketten.jpg" alt="5,25-Zoll-Floppy-Disketten von 3M" class="exponat-bild" onclick="openLightbox('PC 5-25-Zoll Disketten.jpg')">
+        <h3>5,25-Zoll-Floppy-Disketten (ca. 1980er Jahre)</h3>
+        <p>Flexible Magnetscheiben (Floppy Disks) der Marke 3M in Papierschutzhüllen – das klassische Speichermedium früher Heim- und Bürocomputer.</p>
+    </div>
+
+    <div class="box">
+        <img src="PC 3.jpg" alt="Daten-Streamer-Kassette (QIC / Data Cartridge)" class="exponat-bild" onclick="openLightbox('PC 3.jpg')">
+        <h3>Daten-Streamer-Kassette / Data Cartridge (ca. 1980er–1990er Jahre)</h3>
+        <p>Magnetband-Datenkassette (Quarter-Inch Cartridge mit Alu-Grundplatte, umlaufendem Antriebsriemen und Record-Schreibschutz) für Datensicherungen auf Bandlaufwerken.</p>
+    </div>
+
+    <div class="box">
+        <img src="PC 3-5-Zoll Disketten.jpg" alt="Fujifilm 3,5-Zoll-Disketten 2HD" class="exponat-bild" onclick="openLightbox('PC 3-5-Zoll Disketten.jpg')">
+        <h3>3,5-Zoll-Disketten 2HD (ca. 1990er Jahre)</h3>
+        <p>Originalverpackte 10er-Box IBM-formatierter 3,5-Zoll-Disketten (High Density, 1,44 MB) der Marke Fujifilm.</p>
+    </div>
+
+    <div class="box">
+        <img src="PC 4.jpg" alt="PCMCIA-Erweiterungskarten" class="exponat-bild" onclick="openLightbox('PC 4.jpg')">
+        <h3>PCMCIA-Erweiterungskarten (ca. 1990er Jahre)</h3>
+        <p>Steckkarten im Kreditkartenformat (u. a. Xircom) zur Erweiterung damaliger Laptops und Notebooks um Netzwerk-, Modem- oder Speicherfunktionen.</p>
     </div>
 
     <a href="museum.html" class="btn-zurueck">← Zurück zum Museum</a>
@@ -148,7 +119,7 @@
 <footer>
     © 2026 UVC Regionalgruppe Emsland–Osnabrück
     <br>
-    <a href="hosting.html">Hosting & Technik</a> ·
+    <a href="hosting.html">Hosting &amp; Technik</a> ·
     <a href="impressum.html">Impressum</a> ·
     <a href="datenschutz.html">Datenschutz</a>
 </footer>
