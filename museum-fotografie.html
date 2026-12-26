@@ -4,47 +4,54 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Fotografie &amp; Kameras – Museum Hof Blanke | UVC Regionalgruppe Emsland–Osnabrück</title>
-    <meta name="description" content="Historische Fotoapparate, Rollfilm- und Sofortbildkameras, Blitzgeräte sowie Filme und Zubehör im Museum Hof Blanke.">
+    <meta name="description" content="Historische Fotoapparate, Rollfilm- und Sofortbildkameras, Blitzgeräte sowie Filme und Zubehör im Museum Hof Blanke in Bad Laer Müschen.">
+    <meta name="author" content="UVC Regionalgruppe Emsland–Osnabrück">
+
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
+
 <body>
 
 <header>
-    <nav class="navbar">
-        <button class="menu-toggle" onclick="toggleMenu()">☰ Menü</button>
-        <ul class="nav-links" id="navLinks">
-            <li><a href="index.html">Start</a></li>
-            <li><a href="programm.html">Programm</a></li>
-            <li><a href="stammtisch.html">Stammtisch</a></li>
-            <li><a href="ansprechpartner.html">Ansprechpartner</a></li>
-            <li><a href="unimogs.html">Unimogs</a></li>
-            <li><a href="unsere-treffen.html">Unsere Treffen</a></li>
-            <li><a href="andere-treffen.html">Andere Treffen</a></li>
-            <li><a href="bildlaufleisten.html">Bildlaufleisten</a></li>
-            <li><a href="weiterfuehrende-links.html">Weiterführende Links</a></li>
-            <li><a href="intern.html">Intern</a></li>
-            <li><a href="kontakt.html">Kontakt</a></li>
-        </ul>
+    <button class="menu-toggle" onclick="toggleMenu()" aria-label="Menü öffnen oder schließen">☰ Menü</button>
+    <nav id="mainNav">
+        <a href="index.html">Start</a>
+        <a href="programm.html">Programm</a>
+        <a href="stammtisch.html">Stammtisch</a>
+        <a href="ansprechpartner.html">Ansprechpartner</a>
+        <a href="unimogs.html">Unimogs</a>
+        <a href="unsere-treffen.html">Unsere Treffen</a>
+        <a href="andere-treffen.html">Andere Treffen</a>
+        <a href="bildlaufleisten.html">Bildlaufleisten</a>
+        <a href="weiterfuehrende-links.html">Weiterführende Links</a>
+        <a href="intern.html">Intern</a>
+        <a href="kontakt.html">Kontakt</a>
     </nav>
 </header>
 
-<main class="container">
+<div class="container">
     <h1>Museum Hof Blanke – Fotografie &amp; Kameras</h1>
-    <p>Von der klassischen Balgen-Faltkamera der Vorkriegszeit über DDR-Bakelitmodelle und Sofortbildkameras bis hin zu Spiegelreflex- und Kompaktkameras sowie historischem Blitz- und Dunkelkammer-Zubehör dokumentiert diese Abteilung die Entwicklung der analogen Fotografie.</p>
+    <p>
+        Von der klassischen Balgen-Faltkamera der Vorkriegszeit über DDR-Bakelitmodelle und Sofortbildkameras 
+        bis hin zu Spiegelreflex- und Kompaktkameras sowie historischem Blitz- und Dunkelkammer-Zubehör 
+        dokumentiert diese Abteilung die Entwicklung der analogen Fotografie.
+    </p>
 
-    <div class="box">
-        <h2>Eckdaten zur Rubrik</h2>
-        <dl class="datenblatt">
-            <dt>Standort:</dt>
-            <dd>Museum Hof Blanke</dd>
-            <dt>Rubrik:</dt>
-            <dd>Fotografie, Kameras &amp; Zubehör</dd>
-            <dt>Umfang:</dt>
-            <dd>26 dokumentierte Exponate (19 Kameras, 7 Zubehör- &amp; Blitz-Exponate)</dd>
-            <dt>Zeitraum:</dt>
-            <dd>ca. 1930er bis 1990er Jahre</dd>
-        </dl>
-    </div>
+    <dl class="datenblatt">
+        <dt>Standort:</dt>
+        <dd>Hof Blanke, Bad Laer – Ortsteil Müschen</dd>
+
+        <dt>Rubrik:</dt>
+        <dd>Fotografie, Kameras &amp; Zubehör</dd>
+
+        <dt>Umfang:</dt>
+        <dd><strong>27 dokumentierte Exponate</strong> (19 Kameras, 8 Zubehör- &amp; Blitz-Exponate)</dd>
+
+        <dt>Zeitraum:</dt>
+        <dd>ca. 1930er bis 1990er Jahre</dd>
+    </dl>
 
     <h2>Historische Fotoapparate &amp; Kameras</h2>
     <div class="galerie-grid">
@@ -108,7 +115,6 @@
             <h3>Certo Kleinbild-Sucherkamera</h3>
             <p>Solide Kleinbildkamera aus dem traditionsreichen Dresdner Kamerawerk Certo mit manueller Belichtungs- und Entfernungseinstellung.</p>
         </div>
-
         <div class="galerie-karte">
             <img src="Foto REGULA.jpg" alt="King Regula Kleinbildkamera" loading="lazy" onclick="openLightbox('Foto REGULA.jpg')">
             <h3>Regula Kleinbildkamera</h3>
@@ -175,7 +181,6 @@
         </div>
 
         <div class="galerie-karte">
-        <div class="galerie-karte">
             <img src="Foto Filme und Filmdosen.jpg" alt="Kleinbildfilme und Metall-Filmdosen" loading="lazy" onclick="openLightbox('Foto Filme und Filmdosen.jpg')">
             <h3>Kleinbildfilme &amp; Metall-Filmdosen</h3>
             <p>Sammlung historischer 35-mm-Filmspulen, verschraubbarer Aluminium-Filmdosen und Original-Filmschatullen.</p>
@@ -219,18 +224,16 @@
 
     </div>
 
-    <p><a href="museum.html" class="btn-zurueck">← Zurück zum Museum</a></p>
-</main>
+    <a href="museum.html" class="btn-zurueck">← Zurück zum Museum</a>
+</div>
 
 <footer>
-    <p>&copy; 2026 UVC Regionalgruppe Emsland–Osnabrück</p>
-    <p class="footer-links">
-        <a href="hosting.html">Hosting &amp; Technik</a> &middot;
-        <a href="impressum.html">Impressum</a> &middot;
-        <a href="datenschutz.html">Datenschutz</a>
-    </p>
+    © 2026 UVC Regionalgruppe Emsland–Osnabrück
+    <br>
+    <a href="hosting.html">Hosting &amp; Technik</a> ·
+    <a href="impressum.html">Impressum</a> ·
+    <a href="datenschutz.html">Datenschutz</a>
 </footer>
 
-<script src="script.js"></script>
 </body>
 </html>
