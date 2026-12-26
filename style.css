@@ -854,3 +854,30 @@ form button[type="submit"]:hover,
 #baumusterMarquee img[src="mb-435.jpg"] { height: calc(var(--baumuster-hoehe) * 0.92); }
 #baumusterMarquee img[src="bm-437.jpg"] { height: calc(var(--baumuster-hoehe) * 0.93); }
 #baumusterMarquee img[src="mb-405.jpg"] { height: calc(var(--baumuster-hoehe) * 1.00); }
+
+/* Saison-Bild rechts im Logo-Bereich */
+.logo-bereich {
+    position: relative;
+}
+
+.saison-gruss {
+    position: absolute;
+    right: 24px;
+    top: 50%;
+    transform: translateY(-50%);
+    height: 150px;
+    width: auto;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    cursor: pointer;
+}
+
+@media (max-width: 900px) {
+    .saison-gruss {
+        position: static;
+        transform: none;
+        display: block;
+        margin: 16px auto 0;
+        height: 160px;
+    }
+}
