@@ -408,7 +408,22 @@ document.addEventListener("DOMContentLoaded", function () {
         { src: "Foto Unomat 918 B.jpg", text: "Fotografie & Kameras · Elektronenblitz Unomat 918 B" },
         { src: "Foto Kabelauslöser.jpg", text: "Fotografie & Kameras · Mechanischer Drahtauslöser" },
         { src: "Foto Stativ Fa Coja.jpg", text: "Fotografie & Kameras · Teleskop-Stativ Fa. Coja" },
-        { src: "PXL_20261202_110808701.jpg", text: "Fotografie & Kameras · Herma Fotoecken-Spender" }
+        { src: "PXL_20261202_110808701.jpg", text: "Fotografie & Kameras · Herma Fotoecken-Spender" },
+            { src: "PC 5-25-Zoll Disketten.jpg", text: "Büro & Computer · 5,25-Zoll-Floppy-Disketten (3M)" },
+     { src: "PC 3.jpg", text: "Büro & Computer · Daten-Streamer-Kassette (QIC / Data Cartridge)" },
+     { src: "PC 3-5-Zoll Disketten.jpg", text: "Büro & Computer · 3,5-Zoll-Disketten 2HD (Fujifilm)" },
+     { src: "PC 4.jpg", text: "Büro & Computer · PCMCIA-Erweiterungskarten (Xircom)" },
+     { src: "WKZ Hebelschalter.jpg", text: "Werkstatt & Elektro · Metall-Kraftstrom-Hebelschalter (25 A / 500 V)" },
+     { src: "WKZ Sicherungskasten.jpg", text: "Werkstatt & Elektro · Schraubsicherungs-Verteilerkasten (15-fach)" },
+     { src: "Hh Koffer.jpg", text: "Haushalt & Reise · Historische Reisekoffer" },
+     { src: "Hh Masagegerät.jpg", text: "Haushalt & Pflege · Elektrisches Hand-Massagegerät im Koffer" },
+     { src: "Hh Waffeleisen Mexico.jpg", text: "Haushalt & Küche · Elektrisches Waffeleisen „Mexico“" },
+     { src: "Hh Butterdosen.jpg", text: "Kannen, Dosen & Gefäße · Historische Glas-Butterdosen" },
+     { src: "Hh Dose Schatulle.jpg", text: "Kannen, Dosen & Gefäße · Dekorative Aufbewahrungsschatulle" },
+     { src: "TF Videokassette.jpg", text: "Rundfunk, Phono & Film · VHS-Videokassette Sony V E-240" },
+     { src: "AB Holzschuh.jpg", text: "Aschenbecher · Keramikaschenbecher „Holzschuh“ (Delfter Stil)" },
+     { src: "LWS Zapfwellenkompressor.jpg", text: "Landwirtschaft · Historischer Zapfwellenkompressor" }
+
     ];
 
   const baumusterImages = [
