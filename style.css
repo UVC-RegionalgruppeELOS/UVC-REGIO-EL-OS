@@ -837,23 +837,33 @@ form button[type="submit"]:hover,
 }
 
 #baumusterMarquee .marquee-item img {
-    height: var(--baumuster-hoehe);
-    width: auto;
-    object-fit: contain;
-    margin-top: auto;
+  height: var(--baumuster-hoehe);
+  width: auto;
+  object-fit: contain;
+  margin-top: auto;
+  filter: grayscale(100%) contrast(175%) brightness(104%);
+  mix-blend-mode: multiply;
 }
+
+/* Neuere Zeichnungen (bm-*) haben unten ca. 10% Weißrand unter der Bodenlinie */
+#baumusterMarquee img[src^="bm-"] {
+  margin-bottom: calc(var(--baumuster-hoehe) * -0.09);
+  filter: grayscale(100%) contrast(240%) brightness(106%);
+}
+
 /* Exakte Höhen-Abstufung nach Original-Werksmaßen */
 #baumusterMarquee img[src="bm-70200.jpg"],
 #baumusterMarquee img[src="mb-401.jpg"] { height: calc(var(--baumuster-hoehe) * 0.71); }
-#baumusterMarquee img[src="bm-411.jpg"] { height: calc(var(--baumuster-hoehe) * 0.73); }
-#baumusterMarquee img[src="bm-421.jpg"] { height: calc(var(--baumuster-hoehe) * 0.75); }
-#baumusterMarquee img[src="mb-404.jpg"] { height: calc(var(--baumuster-hoehe) * 0.80); }
-#baumusterMarquee img[src="bm-406.jpg"] { height: calc(var(--baumuster-hoehe) * 0.82); }
-#baumusterMarquee img[src="bm-407.jpg"] { height: calc(var(--baumuster-hoehe) * 0.85); }
-#baumusterMarquee img[src="bm-424.jpg"] { height: calc(var(--baumuster-hoehe) * 0.90); }
-#baumusterMarquee img[src="mb-435.jpg"] { height: calc(var(--baumuster-hoehe) * 0.92); }
-#baumusterMarquee img[src="bm-437.jpg"] { height: calc(var(--baumuster-hoehe) * 0.93); }
-#baumusterMarquee img[src="mb-405.jpg"] { height: calc(var(--baumuster-hoehe) * 1.00); }
+#baumusterMarquee img[src="bm-411.jpg"]   { height: calc(var(--baumuster-hoehe) * 0.81); }
+#baumusterMarquee img[src="bm-421.jpg"]   { height: calc(var(--baumuster-hoehe) * 0.83); }
+#baumusterMarquee img[src="mb-404.jpg"]   { height: calc(var(--baumuster-hoehe) * 0.80); }
+#baumusterMarquee img[src="bm-406.jpg"]   { height: calc(var(--baumuster-hoehe) * 0.91); }
+#baumusterMarquee img[src="bm-407.jpg"]   { height: calc(var(--baumuster-hoehe) * 0.94); }
+#baumusterMarquee img[src="bm-424.jpg"]   { height: calc(var(--baumuster-hoehe) * 0.99); }
+#baumusterMarquee img[src="mb-435.jpg"]   { height: calc(var(--baumuster-hoehe) * 0.92); }
+#baumusterMarquee img[src="bm-437.jpg"]   { height: calc(var(--baumuster-hoehe) * 1.02); }
+#baumusterMarquee img[src="mb-405.jpg"]   { height: calc(var(--baumuster-hoehe) * 1.00); }
+
 
 /* Saison-Bild sauber rechts neben dem Logo in der weißen Box */
 .logo-bereich {
