@@ -864,12 +864,14 @@ form button[type="submit"]:hover,
 #baumusterMarquee img[src="bm-437.jpg"]   { height: calc(var(--baumuster-hoehe) * 1.02); }
 #baumusterMarquee img[src="mb-405.jpg"]   { height: calc(var(--baumuster-hoehe) * 1.00); }
 
-/* 411, 406, 421 sind bereits scharfe Vektor-/PNG-Zeichnungen ohne Hintergrund-Abdunklung */
+/* 411, 406, 421: feinen Außenrahmen per clip-path ausblenden */
 #baumusterMarquee img[src*="bm-411"],
 #baumusterMarquee img[src*="bm-406"],
 #baumusterMarquee img[src*="bm-421"] {
-  filter: drop-shadow(0 0 0.35px #000);
+  filter: none;
+  clip-path: inset(4px round 0px);
 }
+
 
 
 
