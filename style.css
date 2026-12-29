@@ -864,12 +864,13 @@ form button[type="submit"]:hover,
 #baumusterMarquee img[src="bm-437.jpg"]   { height: calc(var(--baumuster-hoehe) * 1.02); }
 #baumusterMarquee img[src="mb-405.jpg"]   { height: calc(var(--baumuster-hoehe) * 1.00); }
 
-/* Sehr feine/helle Ausgangszeichnungen gezielt abdunkeln (egal ob .jpg, .png oder .svg) */
+/* 411, 406, 421 sind bereits scharfe Vektor-/PNG-Zeichnungen ohne Hintergrund-Abdunklung */
 #baumusterMarquee img[src*="bm-411"],
 #baumusterMarquee img[src*="bm-406"],
 #baumusterMarquee img[src*="bm-421"] {
-  filter: grayscale(100%) brightness(32%) contrast(500%) drop-shadow(0 0 0.6px #000);
+  filter: drop-shadow(0 0 0.35px #000);
 }
+
 
 
 /* Saison-Bild sauber rechts neben dem Logo in der weißen Box */
