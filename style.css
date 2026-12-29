@@ -767,66 +767,28 @@ form button[type="submit"]:hover,
     max-width: 900px;
     width: 90%;
     margin: 20px auto;
-    padding: 12px 16px;
-}
-
-.marquee-kompakt .marquee {
-    padding: 8px 0;
-}
-
-.marquee-kompakt .marquee-item img {
-    height: 95px;
-    box-shadow: none;
-    background: #ffffff;
-    padding: 4px 8px;
-}
-
-.marquee-track.baumuster-speed {
-    animation-duration: 90s;
-}
-/* --- Kompakte Baureihen-Bildlaufleiste (Startseite) --- */
-.marquee-box.marquee-kompakt {
-    max-width: 900px;
-    width: 90%;
-    margin: 20px auto;
-    padding: 12px 16px;
-}
-
-.marquee-kompakt .marquee {
-    padding: 8px 0;
-}
-
-.marquee-kompakt .marquee-item img {
-    height: 95px;
-    box-shadow: none;
-    background: #ffffff;
-    padding: 4px 8px;
-}
-
-.marquee-track.baumuster-speed {
-    animation-duration: 90s;
-}
-/* Kompakte Baureihen-Laufleiste auf der Startseite */
-.marquee-kompakt {
     padding: 8px 12px;
 }
 
-.marquee-kompakt .marquee-item img {
-    height: 75px;
-    width: auto;
-    object-fit: contain;
+.marquee-kompakt .marquee {
+    padding: 8px 0;
 }
 
 .marquee-kompakt .marquee-caption {
     font-size: 0.75rem;
     padding: 3px 6px;
 }
+
+.marquee-track.baumuster-speed {
+    animation-duration: 90s;
+}
+
 /* =========================================================
    Baureihen-Bildlaufleiste – Maßstabsgetreue Größenverhältnisse
    ========================================================= */
 
 #baumusterMarquee {
-    --baumuster-hoehe: 105px; /* Hier bei Bedarf noch schmaler oder höher stellen */
+    --baumuster-hoehe: 105px;
 }
 
 #baumusterMarquee .marquee-item {
@@ -836,55 +798,40 @@ form button[type="submit"]:hover,
     height: calc(var(--baumuster-hoehe) + 26px);
 }
 
-#baumusterMarquee .marquee-item img {
-  height: var(--baumuster-hoehe);
-  width: auto;
-  object-fit: contain;
-  margin-top: auto;
-  filter: grayscale(100%) contrast(175%) brightness(104%);
-  mix-blend-mode: multiply;
-}
-
-/* Neuere Zeichnungen (bm-* und mb-70200) haben unten ca. 10% Weißrand unter der Bodenlinie */
-#baumusterMarquee img[src^="bm-"],
-#baumusterMarquee img[src="mb-70200.jpg"] {
-  margin-bottom: calc(var(--baumuster-hoehe) * -0.09);
-  filter: grayscale(100%) contrast(240%) brightness(106%);
-}
-
 /* Basis für alle Baureihen-Zeichnungen */
 #baumusterMarquee .marquee-item img {
-  height: var(--baumuster-hoehe);
-  width: auto;
-  object-fit: contain;
-  margin-top: auto;
-  margin-bottom: 0;
-  filter: grayscale(100%) contrast(170%) brightness(95%);
-  mix-blend-mode: multiply;
+    height: var(--baumuster-hoehe);
+    width: auto;
+    object-fit: contain;
+    box-shadow: none;
+    background: transparent;
+    padding: 0 8px;
+    margin-top: auto;
+    margin-bottom: 0;
+    filter: grayscale(100%) contrast(165%) brightness(96%);
+    mix-blend-mode: multiply;
 }
 
-/* 411, 406, 421: scharfe SVGs ohne Filter, feinen Außenrahmen abschneiden */
+/* 411, 406, 421: scharfe SVGs ohne Filter, Außenrahmen abschneiden */
 #baumusterMarquee img[src*="bm-411"],
 #baumusterMarquee img[src*="bm-406"],
 #baumusterMarquee img[src*="bm-421"] {
-  filter: none;
-  clip-path: inset(8% 4% 8% 4%);
+    filter: none;
+    clip-path: inset(10% 5% 10% 5%);
 }
 
 /* Exakte Höhen & gemeinsame Straßenlinie für jedes einzelne Fahrzeug */
 #baumusterMarquee img[src*="70200"]  { height: calc(var(--baumuster-hoehe) * 0.78); margin-bottom: calc(var(--baumuster-hoehe) * -0.07); }
 #baumusterMarquee img[src*="mb-401"] { height: calc(var(--baumuster-hoehe) * 0.71); margin-bottom: 0; }
 #baumusterMarquee img[src*="mb-404"] { height: calc(var(--baumuster-hoehe) * 0.80); margin-bottom: 0; }
-#baumusterMarquee img[src*="bm-411"] { height: calc(var(--baumuster-hoehe) * 0.84); margin-bottom: calc(var(--baumuster-hoehe) * -0.09); }
-#baumusterMarquee img[src*="bm-406"] { height: calc(var(--baumuster-hoehe) * 0.92); margin-bottom: calc(var(--baumuster-hoehe) * -0.10); }
-#baumusterMarquee img[src*="bm-421"] { height: calc(var(--baumuster-hoehe) * 0.85); margin-bottom: calc(var(--baumuster-hoehe) * -0.09); }
+#baumusterMarquee img[src*="bm-411"] { height: calc(var(--baumuster-hoehe) * 0.86); margin-bottom: calc(var(--baumuster-hoehe) * -0.10); }
+#baumusterMarquee img[src*="bm-406"] { height: calc(var(--baumuster-hoehe) * 0.94); margin-bottom: calc(var(--baumuster-hoehe) * -0.11); }
+#baumusterMarquee img[src*="bm-421"] { height: calc(var(--baumuster-hoehe) * 0.87); margin-bottom: calc(var(--baumuster-hoehe) * -0.10); }
 #baumusterMarquee img[src*="bm-407"] { height: calc(var(--baumuster-hoehe) * 0.90); margin-bottom: calc(var(--baumuster-hoehe) * -0.05); }
 #baumusterMarquee img[src*="bm-424"] { height: calc(var(--baumuster-hoehe) * 0.95); margin-bottom: calc(var(--baumuster-hoehe) * -0.05); }
 #baumusterMarquee img[src*="mb-435"] { height: calc(var(--baumuster-hoehe) * 0.92); margin-bottom: 0; }
 #baumusterMarquee img[src*="bm-437"] { height: calc(var(--baumuster-hoehe) * 0.98); margin-bottom: calc(var(--baumuster-hoehe) * -0.05); }
 #baumusterMarquee img[src*="mb-405"] { height: calc(var(--baumuster-hoehe) * 1.00); margin-bottom: 0; }
-
-
 
 
 /* Saison-Bild sauber rechts neben dem Logo in der weißen Box */
