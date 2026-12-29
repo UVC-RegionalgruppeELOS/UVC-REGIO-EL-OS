@@ -427,7 +427,7 @@ document.addEventListener("DOMContentLoaded", function () {
     ];
 
   const baumusterImages = [
-    { src: "bm-70200.jpg", text: "70200 (1948–1951)" },
+    { src: "mb-70200.jpg", text: "70200 (1948–1951)" },
     { src: "mb-401.jpg",   text: "401 (1953–1956)" },
     { src: "mb-404.jpg",   text: "404 (1955–1980)" },
     { src: "bm-411.jpg",   text: "411 (1956–1974)" },
