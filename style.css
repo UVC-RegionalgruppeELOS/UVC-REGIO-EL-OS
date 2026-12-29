@@ -821,17 +821,18 @@ form button[type="submit"]:hover,
 }
 
 /* Exakte Höhen & gemeinsame Straßenlinie für jedes einzelne Fahrzeug */
-#baumusterMarquee img[src*="70200"]  { height: calc(var(--baumuster-hoehe) * 0.78); margin-bottom: -10px; }
-#baumusterMarquee img[src*="mb-401"] { height: calc(var(--baumuster-hoehe) * 0.71); margin-bottom: -10px; }
-#baumusterMarquee img[src*="mb-404"] { height: calc(var(--baumuster-hoehe) * 0.80); margin-bottom: -10px; }
+#baumusterMarquee img[src*="70200"]  { height: calc(var(--baumuster-hoehe) * 0.78); margin-bottom: -15px; }
+#baumusterMarquee img[src*="mb-401"] { height: calc(var(--baumuster-hoehe) * 0.71); margin-bottom: -15px; }
+#baumusterMarquee img[src*="mb-404"] { height: calc(var(--baumuster-hoehe) * 0.80); margin-bottom: -15px; }
 #baumusterMarquee img[src*="bm-411"] { height: calc(var(--baumuster-hoehe) * 0.86); margin-bottom: -11px; }
 #baumusterMarquee img[src*="bm-406"] { height: calc(var(--baumuster-hoehe) * 0.94); margin-bottom: -12px; }
 #baumusterMarquee img[src*="bm-421"] { height: calc(var(--baumuster-hoehe) * 0.87); margin-bottom: -11px; }
-#baumusterMarquee img[src*="bm-407"] { height: calc(var(--baumuster-hoehe) * 0.90); margin-bottom: -8px; }
-#baumusterMarquee img[src*="bm-424"] { height: calc(var(--baumuster-hoehe) * 0.95); margin-bottom: -8px; }
-#baumusterMarquee img[src*="mb-435"] { height: calc(var(--baumuster-hoehe) * 0.92); margin-bottom: -10px; }
-#baumusterMarquee img[src*="bm-437"] { height: calc(var(--baumuster-hoehe) * 0.98); margin-bottom: -8px; }
-#baumusterMarquee img[src*="mb-405"] { height: calc(var(--baumuster-hoehe) * 1.00); margin-bottom: -10px; }
+#baumusterMarquee img[src*="bm-407"] { height: calc(var(--baumuster-hoehe) * 0.90); margin-bottom: -12px; }
+#baumusterMarquee img[src*="bm-424"] { height: calc(var(--baumuster-hoehe) * 0.95); margin-bottom: -12px; }
+#baumusterMarquee img[src*="mb-435"] { height: calc(var(--baumuster-hoehe) * 0.92); margin-bottom: -15px; }
+#baumusterMarquee img[src*="bm-437"] { height: calc(var(--baumuster-hoehe) * 0.98); margin-bottom: -12px; }
+#baumusterMarquee img[src*="mb-405"] { height: calc(var(--baumuster-hoehe) * 1.00); margin-bottom: -15px; }
+
 
 
 
