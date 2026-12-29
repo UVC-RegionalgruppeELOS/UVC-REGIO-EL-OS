@@ -798,7 +798,7 @@ form button[type="submit"]:hover,
     height: calc(var(--baumuster-hoehe) + 26px);
 }
 
-/* Basis für alle Baureihen-Zeichnungen: grauen Kasten komplett weiß ziehen */
+/* Basis für alle Baureihen-Zeichnungen: Original-Striche erhalten, Hintergrund transparent verschmelzen */
 #baumusterMarquee .marquee-item img {
     height: var(--baumuster-hoehe);
     width: auto;
@@ -808,16 +808,17 @@ form button[type="submit"]:hover,
     padding: 0 8px;
     margin-top: auto;
     margin-bottom: 0;
-    filter: grayscale(100%) contrast(210%) brightness(135%);
+    filter: none;
+    mix-blend-mode: multiply;
 }
 
-/* 411, 406, 421: scharfe SVGs ohne Filter, Außenrahmen abschneiden */
+/* 411, 406, 421: Außenrahmen abschneiden */
 #baumusterMarquee img[src*="bm-411"],
 #baumusterMarquee img[src*="bm-406"],
 #baumusterMarquee img[src*="bm-421"] {
-    filter: none;
     clip-path: inset(10% 5% 10% 5%);
 }
+
 
 /* Exakte Höhen & gemeinsame Straßenlinie für jedes einzelne Fahrzeug */
 #baumusterMarquee img[src*="70200"]  { height: calc(var(--baumuster-hoehe) * 0.78); margin-bottom: -18px; }
