@@ -808,8 +808,9 @@ form button[type="submit"]:hover,
     padding: 0 8px;
     margin-top: auto;
     margin-bottom: 0;
-    filter: grayscale(100%) contrast(155%) brightness(104%);
+    filter: grayscale(100%) contrast(165%) brightness(112%);
 }
+
 
 /* 411, 406, 421: scharfe SVGs ohne Filter, Außenrahmen abschneiden */
 #baumusterMarquee img[src*="bm-411"],
