@@ -864,13 +864,31 @@ form button[type="submit"]:hover,
 #baumusterMarquee img[src="bm-437.jpg"]   { height: calc(var(--baumuster-hoehe) * 1.02); }
 #baumusterMarquee img[src="mb-405.jpg"]   { height: calc(var(--baumuster-hoehe) * 1.00); }
 
-/* 411, 406, 421: feinen Außenrahmen per clip-path ausblenden */
+/* Alle Baureihen-Zeichnungen einheitlich kontrastreich ohne Linienverlust */
+#baumusterMarquee .marquee-item img {
+  height: var(--baumuster-hoehe);
+  width: auto;
+  object-fit: contain;
+  margin-top: auto;
+  filter: grayscale(100%) contrast(165%) brightness(96%);
+  mix-blend-mode: multiply;
+}
+
+/* Neuere Zeichnungen (bm-* und 70200) auf gleiche Bodenlinie setzen */
+#baumusterMarquee img[src^="bm-"],
+#baumusterMarquee img[src="mb-70200.jpg"] {
+  margin-bottom: calc(var(--baumuster-hoehe) * -0.09);
+  filter: grayscale(100%) contrast(185%) brightness(94%);
+}
+
+/* 411, 406, 421: Außenrahmen im SVG wegschneiden und ohne Helligkeitsfilter lassen */
 #baumusterMarquee img[src*="bm-411"],
 #baumusterMarquee img[src*="bm-406"],
 #baumusterMarquee img[src*="bm-421"] {
   filter: none;
-  clip-path: inset(4px round 0px);
+  clip-path: inset(12px round 0px);
 }
+
 
 
 
