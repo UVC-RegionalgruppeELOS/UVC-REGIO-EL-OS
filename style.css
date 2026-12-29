@@ -864,6 +864,13 @@ form button[type="submit"]:hover,
 #baumusterMarquee img[src="bm-437.jpg"]   { height: calc(var(--baumuster-hoehe) * 1.02); }
 #baumusterMarquee img[src="mb-405.jpg"]   { height: calc(var(--baumuster-hoehe) * 1.00); }
 
+/* Sehr feine/helle Ausgangszeichnungen gezielt abdunkeln, damit keine Linien ausbleichen */
+#baumusterMarquee img[src="bm-411.jpg"],
+#baumusterMarquee img[src="bm-406.jpg"],
+#baumusterMarquee img[src="bm-421.jpg"] {
+  filter: grayscale(100%) brightness(52%) contrast(380%) drop-shadow(0 0 0.5px #000);
+}
+
 
 /* Saison-Bild sauber rechts neben dem Logo in der weißen Box */
 .logo-bereich {
