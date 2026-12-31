@@ -762,16 +762,17 @@ form button[type="submit"]:hover,
     border-radius: 6px;
     cursor: zoom-in;
 }
+
 /* --- Kompakte Baureihen-Bildlaufleiste (Startseite) --- */
 .marquee-box.marquee-kompakt {
     max-width: 900px;
     width: 90%;
     margin: 14px auto;
-    padding: 4px 10px !important;
+    padding: 4px 10px;
 }
 
 .marquee-box.marquee-kompakt .marquee {
-    padding: 0 !important;
+    padding: 0;
     height: 112px;
     display: flex;
     align-items: center;
@@ -813,13 +814,6 @@ form button[type="submit"]:hover,
     mix-blend-mode: multiply;
 }
 
-/* Unimog 405 optisch auf die Radlinie des 437 absenken */
-#baumusterMarquee img[src*="mb-405"] {
-    height: calc(var(--baumuster-hoehe) * 1.00);
-    transform: translateY(5px);
-}
-
-
 /* 411, 406, 421: feinen Außenrahmen abschneiden */
 #baumusterMarquee img[src*="bm-411"],
 #baumusterMarquee img[src*="bm-406"],
@@ -838,8 +832,7 @@ form button[type="submit"]:hover,
 #baumusterMarquee img[src*="bm-424"] { height: calc(var(--baumuster-hoehe) * 0.95); }
 #baumusterMarquee img[src*="mb-435"] { height: calc(var(--baumuster-hoehe) * 0.95); }
 #baumusterMarquee img[src*="bm-437"] { height: calc(var(--baumuster-hoehe) * 0.98); }
-#baumusterMarquee img[src*="mb-405"] { height: calc(var(--baumuster-hoehe) * 1.00); }
-
+#baumusterMarquee img[src*="mb-405"] { height: calc(var(--baumuster-hoehe) * 1.00); transform: translateY(5px); }
 
 
 
