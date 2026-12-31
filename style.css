@@ -766,28 +766,27 @@ form button[type="submit"]:hover,
 .marquee-box.marquee-kompakt {
     max-width: 900px;
     width: 90%;
-    margin: 16px auto;
-    padding: 4px 10px;
+    margin: 14px auto;
+    padding: 4px 10px !important;
 }
 
-.marquee-kompakt .marquee {
-    padding: 2px 0;
+.marquee-box.marquee-kompakt .marquee {
+    padding: 0 !important;
+    height: 112px;
+    display: flex;
+    align-items: center;
 }
 
-.marquee-kompakt .marquee-caption {
-    font-size: 0.75rem;
-    margin-top: 0;
-    padding: 0 6px 2px 6px;
-    line-height: 1.2;
+.marquee-box.marquee-kompakt .marquee-caption {
+    font-size: 0.74rem;
+    margin-top: -4px;
+    padding: 0 6px;
+    line-height: 1.15;
 }
 
 .marquee-track.baumuster-speed {
     animation-duration: 90s;
 }
-
-/* =========================================================
-   Baureihen-Bildlaufleiste – Maßstabsgetreue Größenverhältnisse
-   ========================================================= */
 
 #baumusterMarquee {
     --baumuster-hoehe: 105px;
@@ -798,7 +797,8 @@ form button[type="submit"]:hover,
     flex-direction: column;
     justify-content: flex-end;
     align-items: center;
-    height: calc(var(--baumuster-hoehe) + 18px);
+    height: 110px;
+    margin-top: -6px;
 }
 
 #baumusterMarquee .marquee-item img {
