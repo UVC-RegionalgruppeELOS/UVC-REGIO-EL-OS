@@ -426,18 +426,19 @@ document.addEventListener("DOMContentLoaded", function () {
 
     ];
 
-  const baumusterImages = [
+ const baumusterImages = [
     { src: "mb-70200.jpg", text: "70200 (1948–1951)" },
     { src: "mb-401.jpg",   text: "401 (1953–1956)" },
     { src: "mb-404.jpg",   text: "404 (1955–1980)" },
     { src: "bm-411.jpg",   text: "411 (1956–1974)" },
-    { src: "bm-406.jpg",   text: "406 (1963–1989)" },
-    { src: "bm-421.jpg",   text: "421 (1966–1989)" },
+    { src: "bm-406.jpg",   text: "421 (1966–1989)" },
+    { src: "bm-421.jpg",   text: "406 (1963–1989)" },
     { src: "bm-407.jpg",   text: "407 / 417 (1988–1993)" },
     { src: "bm-424.jpg",   text: "424 / 427 (1976–2001)" },
     { src: "mb-435.jpg",   text: "437 (ab 1988)" },
     { src: "mb-405.jpg",   text: "405 / UGN (ab 2000)" }
 ];
+
 
     buildSeamlessMarquee("unimogScroll", unimogImages);
     buildSeamlessMarquee("museumScroll", museumImages);
