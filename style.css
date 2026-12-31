@@ -293,14 +293,14 @@ footer a:hover {
     border: 1px solid #d4d4d4;
     border-radius: 20px;
 }
-
 .counter img {
-    height: 15px;
+    height: 14px;
     width: auto;
     vertical-align: middle;
     border-radius: 3px;
-    opacity: 0.78;
-    filter: grayscale(35%) contrast(90%);
+    opacity: 0.72;
+    filter: grayscale(100%) contrast(85%);
+    mix-blend-mode: multiply;
     transition: opacity 0.2s ease;
 }
 
