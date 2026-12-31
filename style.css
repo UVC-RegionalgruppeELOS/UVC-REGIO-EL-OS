@@ -822,7 +822,7 @@ form button[type="submit"]:hover,
 }
 
 /* Maßstabsgetreue Höhen */
-#baumusterMarquee img[src*="70200"]  { height: calc(var(--baumuster-hoehe) * 0.78); }
+#baumusterMarquee img[src*="70200"]  { height: calc(var(--baumuster-hoehe) * 0.78); transform: translateY(-4px); }
 #baumusterMarquee img[src*="mb-401"] { height: calc(var(--baumuster-hoehe) * 0.74); }
 #baumusterMarquee img[src*="mb-404"] { height: calc(var(--baumuster-hoehe) * 0.82); }
 #baumusterMarquee img[src*="bm-411"] { height: calc(var(--baumuster-hoehe) * 0.86); }
@@ -832,7 +832,7 @@ form button[type="submit"]:hover,
 #baumusterMarquee img[src*="bm-424"] { height: calc(var(--baumuster-hoehe) * 0.95); }
 #baumusterMarquee img[src*="mb-435"] { height: calc(var(--baumuster-hoehe) * 0.95); }
 #baumusterMarquee img[src*="bm-437"] { height: calc(var(--baumuster-hoehe) * 0.98); }
-#baumusterMarquee img[src*="mb-405"] { height: calc(var(--baumuster-hoehe) * 1.00); transform: translateY(5px); }
+#baumusterMarquee img[src*="mb-405"] { height: calc(var(--baumuster-hoehe) * 1.00); transform: translateY(1px); }
 
 
 
