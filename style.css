@@ -871,18 +871,36 @@ form button[type="submit"]:hover,
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 14px;
-    flex-wrap: wrap;
+    gap: 12px;
+    flex-wrap: nowrap;
 }
 
 .foto-des-tages-titel {
-    font-size: 0.95rem;
+    font-size: 0.9rem;
     font-weight: 700;
     color: var(--gruen);
+    white-space: nowrap;
 }
 
 .foto-des-tages-archiv {
-    font-size: 0.9rem;
+    font-size: 0.88rem;
     font-weight: 600;
     white-space: nowrap;
 }
+
+@media (max-width: 480px) {
+    .foto-des-tages-zeile {
+        gap: 8px;
+    }
+
+    .foto-des-tages-titel,
+    .foto-des-tages-archiv {
+        font-size: 0.8rem;
+    }
+
+    .logo-bereich img.saison-gruss {
+        height: 110px;
+        max-height: 110px;
+    }
+}
+
