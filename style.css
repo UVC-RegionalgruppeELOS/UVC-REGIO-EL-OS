@@ -867,17 +867,22 @@ form button[type="submit"]:hover,
         max-height: 140px;
     }
 }
-.foto-des-tages {
-    margin: 0;
+.foto-des-tages-zeile {
     display: flex;
-    flex-direction: column;
     align-items: center;
+    justify-content: center;
+    gap: 14px;
+    flex-wrap: wrap;
 }
 
-.foto-des-tages figcaption {
-    margin-top: 6px;
+.foto-des-tages-titel {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--gruen);
+}
+
+.foto-des-tages-archiv {
     font-size: 0.9rem;
     font-weight: 600;
-    color: var(--uvc-gruen, #1f4d2b);
-    letter-spacing: 0.02em;
+    white-space: nowrap;
 }
