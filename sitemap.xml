@@ -5,11 +5,18 @@
   xsi:schemaLocation="http://sitemaps.org
                       http://sitemaps.org">
 
+
   <!-- Startseite -->
   <url>
     <loc>https://uvc-regionalgruppeelos.github.io/UVC-REGIO-EL-OS/index.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://uvc-regionalgruppeelos.github.io/UVC-REGIO-EL-OS/foto-des-tages-archiv.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.7</priority>
   </url>
 
   <!-- Hauptseiten -->
