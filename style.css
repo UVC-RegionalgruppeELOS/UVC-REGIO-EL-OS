@@ -65,7 +65,8 @@ nav a {
     border-radius: 6px;
 }
 
-@media (max-width: 960px) {
+@media (max-width: 1120px) {
+
     header {
         text-align: left;
         padding: 12px 15px;
